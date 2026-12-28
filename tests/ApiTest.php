@@ -19,7 +19,7 @@ final class ApiTest extends \PHPUnit\Framework\TestCase
 
     public function testObjectDebugSet()
     {
-        $gateway = GatewayFactory::get('testKey', $debug = true);
+        $gateway = GatewayFactory::get('testKey', null, true);
         $api = new Api($gateway);
 
         $this->assertSame($api->getGateway(), $gateway);
