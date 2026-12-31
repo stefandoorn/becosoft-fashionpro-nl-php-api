@@ -20,7 +20,7 @@ final class Gateway implements GatewayInterface
      */
     protected $logger;
 
-    public function __construct(ClientInterface $client = null, LoggerInterface $logger = null)
+    public function __construct(?ClientInterface $client = null, ?LoggerInterface $logger = null)
     {
         $this->client = $client;
         $this->logger = $logger ? $logger : new NullLogger();
