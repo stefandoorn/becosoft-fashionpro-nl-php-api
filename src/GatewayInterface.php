@@ -9,7 +9,7 @@ use Psr\Log\LoggerInterface;
 
 interface GatewayInterface
 {
-    public function __construct(ClientInterface $client = null, LoggerInterface $logger = null);
+    public function __construct(?ClientInterface $client = null, ?LoggerInterface $logger = null);
 
     public function getClient(): ClientInterface;
 
